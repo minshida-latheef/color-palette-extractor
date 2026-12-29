@@ -17,6 +17,8 @@ A sleek, dark-mode image color palette extractor built with vanilla HTML, CSS, a
 \- \*\*One-Click HEX Copy:\*\* Click any color swatch to copy its HEX code straight to your clipboard.
 
 
+[click to view](https://minshida-latheef.github.io/color-palette-extractor/)
+
 
 \## Getting Started
 
