@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HueDrop | Image Color Palette Extractor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>HueDrop</h1>
+    <p class="subtitle">Upload an image to extract its dominant color palette</p>
+
+    <label id="drop-zone" class="drop-zone">
+      <input type="file" id="file-input" accept="image/*" hidden>
+      <span id="drop-text">Click to upload or drag & drop an image</span>
+      <canvas id="preview-canvas" class="hidden"></canvas>
+    </label>
+
+    <div id="picked-bar" class="picked-bar hidden">
+      <span>Clicked Pixel:</span>
+      <button id="picked-swatch" class="picked-swatch">#000000</button>
+    </div>
+
+    <section id="palette" class="palette"></section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
